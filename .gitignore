@@ -2,3 +2,4 @@ dl-env/
 .ipynb_checkpoints/
 .jupyter/
 __pycache__/
+.DS_Store

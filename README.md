@@ -1,0 +1,49 @@
+# Deep Learning Practice 🚀
+
+Welcome to my Deep Learning practice repository!
+
+I'm a Computer Science Engineering student working toward becoming an **AI Engineer**. This repository documents my journey of learning Deep Learning through hands-on Python coding, neural network implementations, experiments, and practical exercises.
+
+## 🎯 Goals
+
+- Understand the fundamentals of Neural Networks and Deep Learning.
+- Learn how neural networks learn through forward propagation and backpropagation.
+- Implement neural networks using NumPy, TensorFlow, and Keras.
+- Understand activation functions, loss functions, optimizers, and model evaluation.
+- Build practical Deep Learning projects and maintain a consistent GitHub portfolio.
+
+## 📚 Topics Covered
+
+| **No.** | **Notebook** | **Topics** |
+| ------- | ------------ | ---------- |
+| 01 | `01_Neural_Network_Fundamentals.ipynb` | Neural network architecture, inputs, weights, biases, weighted sums, layers and NumPy implementation |
+| 02 | `02_ReLU_Activation.ipynb` | Activation functions, ReLU, Sigmoid, Tanh, ReLU gradients, Dying ReLU problem, Leaky ReLU and visualization |
+
+## 🛠️ Tools and Technologies
+
+- Python
+- NumPy
+- Matplotlib
+- TensorFlow
+- Keras
+- JupyterLab
+- Git and GitHub
+
+## ▶️ How to Use This Repository
+
+1. Open any `.ipynb` notebook.
+2. Download the notebook or open it using Jupyter Notebook/JupyterLab.
+3. Run the code cells step by step.
+4. Explore the outputs and experiment with the concepts.
+
+## 📈 Learning Approach
+
+I learn by understanding mathematical concepts, implementing neural networks, experimenting with different activation functions, and analyzing the outputs of each implementation.
+
+This repository is a work in progress. I will continue adding notebooks, projects, and new Deep Learning concepts as I progress toward my AI Engineer goal.
+
+---
+
+**Maintained by:** [Pavan Damarla](https://github.com/PavanDamarla-15)
+
+**GitHub Repository:** [dl-practice](https://github.com/PavanDamarla-15/dl-practice)
