@@ -20,6 +20,7 @@ I'm a Computer Science Engineering student working toward becoming an **AI Engin
 | 02 | `02_ReLU_Activation.ipynb` | Activation functions, ReLU, Sigmoid, Tanh, ReLU gradients, Dying ReLU problem, Leaky ReLU and visualization |
 | 03 | 'Optimize_CNN_Model.ipnyb' | Create CNN Model and Optimize it using Keras Tuner |
 | 04 | `Forward_Backpropagation.ipynb` | Forward propagation, loss calculation, backpropagation, Chain Rule, gradient calculation, backpropagation through hidden layers, Gradient Descent and neural network training |
+| 05 | `Word_Embedding.ipynb` | Word representation, integer encoding using one_hot(), sequence padding, Keras Embedding layer and embedding dimensions |
 
 ## 🛠️ Tools and Technologies
 
