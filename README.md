@@ -21,6 +21,7 @@ I'm a Computer Science Engineering student working toward becoming an **AI Engin
 | 03 | 'Optimize_CNN_Model.ipnyb' | Create CNN Model and Optimize it using Keras Tuner |
 | 04 | `Forward_Backpropagation.ipynb` | Forward propagation, loss calculation, backpropagation, Chain Rule, gradient calculation, backpropagation through hidden layers, Gradient Descent and neural network training |
 | 05 | `Word_Embedding.ipynb` | Word representation, integer encoding using one_hot(), sequence padding, Keras Embedding layer and embedding dimensions |
+| 06 | `Stock_Price_Prediction_Stacked_LSTM.ipynb` | Time-series forecasting using Stacked LSTM, Apple stock price data preprocessing, MinMax scaling, sequence creation, model training, evaluation using RMSE, MAE and MAPE, and recursive 30-day stock price forecasting |
 
 ## 🛠️ Tools and Technologies
 
